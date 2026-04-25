@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-deep: #0a1518;
+  --color-bg-elevated: #10222a;
+  --color-neon-cyan: #19e5e5;
+  --color-neon-magenta: #ff2eaa;
+  --color-neon-violet: #7c4dff;
+  --color-electric-mist: #4adef5;
+  --color-ink: #ffffff;
+  --color-ink-muted: #9cb4bb;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --neon-current: #19e5e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  background: #0a1518;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  cursor: none;
+}
+
+@media (max-width: 900px) {
+  body {
+    cursor: auto;
+  }
+}
+
+button,
+a {
+  cursor: none;
+}
+
+::selection {
+  background: var(--neon-current);
+  color: #0a1518;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  background: transparent;
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-body {
+  font-family: "Inter", sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.caption {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #9cb4bb;
+}
+
+.display-xl {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+}
+
+.glow-current {
+  text-shadow: 0 0 50px var(--neon-current);
+}
+
+.text-ink-muted {
+  color: #9cb4bb;
+}
+
+.bg-deep {
+  background-color: #0a1518;
+}
+
+@keyframes hud-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hud-spin-rev {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.hud-ring-spin {
+  animation: hud-spin 80s linear infinite;
+  will-change: transform;
+}
+
+.hud-ring-spin-rev {
+  animation: hud-spin-rev 60s linear infinite;
+  will-change: transform;
+}
+
+.content-section {
+  content-visibility: auto;
+  contain-intrinsic-size: 100vh;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+}

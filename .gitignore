@@ -1,0 +1,12 @@
+node_modules
+dist
+.vite
+.env
+.env.local
+.gen_assets.log
+.gen_assets.py
+.regen_*.py
+*.log
+.DS_Store
+.idea
+.vscode
